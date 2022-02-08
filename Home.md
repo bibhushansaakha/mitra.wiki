@@ -1,1 +1,1 @@
-Welcome to the mitra wiki!
+Welcome to the Mitra wiki! We are a team of students from Kathmandu University that have teamed up for our semester project. We will be implementing Qt Creator based on C++ to create our project "Mitra".
